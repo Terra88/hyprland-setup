@@ -232,7 +232,9 @@
     @media (max-width: 900px) {
       .hero { grid-template-columns: 1fr; min-height: auto; gap: 48px; }
       .hero-copy { max-width: 680px; }
-      .feature-grid { grid-template-columns: 1fr; }
+      .hero-shot::before { display: none; }
+      .hero-shot img { transform: none; }
+      .feature-grid { grid-template-columns: repeat(2, 1fr); }
       .feature { min-height: 180px; }
       .feature-number { margin-bottom: 26px; }
       .gallery { grid-template-columns: 1fr; }
@@ -247,6 +249,7 @@
       section { padding: 68px 0; }
       .section-heading { display: block; }
       .section-heading p { margin-top: 18px; }
+      .feature-grid { grid-template-columns: 1fr; }
       .gallery a:last-child { grid-template-columns: 1fr; }
       .key-grid { grid-template-columns: 1fr; }
       .key-row:nth-child(odd), .key-row:nth-child(even) { padding: 0; border-left: 0; }
@@ -336,7 +339,7 @@
           <div class="eyebrow">Quick start</div>
           <h2>Install in a few commands.</h2>
           <p>Requires Arch Linux and the packages listed in the repository README.</p>
-          <a class="button button-secondary" href="README.md">Read full guide</a>
+          <a class="button button-secondary" href="https://github.com/Terra88/hyprland-setup/blob/main/README.md" target="_blank" rel="noreferrer">Read full guide ↗</a>
         </div>
         <div class="code" aria-label="Installation commands">
           <div class="code-header" aria-hidden="true"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
