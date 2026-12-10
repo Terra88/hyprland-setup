@@ -28,9 +28,9 @@ The full system palette follows your active wallpaper or a preset theme automati
 
 ![Hyprland desktop](https://github.com/user-attachments/assets/056cf580-939d-492b-88aa-e6e68626d51a)
 
-![Hyprland themed interface](https://github.com/user-attachments/assets/73a7cdba-ecc0-4bf8-afb1-4e7c7c8b1cc0)
+![Hyprland themed interface](https://github.com/user-attachments/assets/73a7cdba-b56a-4ea5-9a41-0c77ee971eff)
 
-![Hyprland workspace](https://github.com/user-attachments/assets/820e8665-b608-4455-80c8-5e47a8df4b74)
+![Hyprland workspace](https://github.com/user-attachments/assets/820e8665-b608-4455-80c8-5e37b8d78321)
 
 ---
 
